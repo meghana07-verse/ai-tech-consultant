@@ -89,3 +89,19 @@ This is an initial working baseline, not a production-ready system.
 - Claude API integration is not implemented in this version.
 
 Further development and evaluation are required before all assignment requirements can be considered complete.
+## Deployed Services
+
+### Task 1 – Knowledge Brain
+https://knowledge-brain-api-8kpi.onrender.com/docs
+
+### Task 2 – Inbox Agent
+https://inbox-agent-api-cx7y.onrender.com/health
+
+### Task 3 – Meeting to Scope
+https://meeting-to-scope-api-rzhi.onrender.com/docs
+
+## Deployment Verification
+
+- Task 1: Public API deployed and tested.
+- Task 2: Public API deployed; successfully calls Task 1.
+- Task 3: Public API deployed; both endpoints tested successfully.
