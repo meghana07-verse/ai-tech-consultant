@@ -27,4 +27,8 @@ const server=http.createServer(async(req,res)=>{
   if(req.method==="POST" && req.url==="/feedback"){let raw="";for await(const c of req)raw+=c;try{const item=JSON.parse(raw) as Feedback;item.unchanged=item.draft.trim()===item.finalReply.trim();history.push(item);const k=kind(item.email.subject,item.email.body);const streak=history.slice().reverse().filter(x=>x.unchanged&&kind(x.email.subject,x.email.body)===k).length;res.end(JSON.stringify({saved:true,kind:k,unchangedStreak:streak,autonomousSendingEnabled:false,message:"Feedback saved. Auto-send remains disabled in this safe starter version."}));}catch(e){res.statusCode=400;res.end(JSON.stringify({error:String(e)}));}return;}
   res.statusCode=404;res.end(JSON.stringify({error:"Not found"}));
 });
-server.listen(3000,"127.0.0.1",()=>console.log("Inbox Agent running at http://127.0.0.1:3000"));
+const PORT = Number(process.env.PORT ?? 3000);
+
+server.listen(PORT, "0.0.0.0", () =>
+  console.log(`Inbox Agent running on port ${PORT}`)
+);
