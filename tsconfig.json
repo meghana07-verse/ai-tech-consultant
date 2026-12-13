@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "outDir": "dist",
+    "rootDir": "task2_inbox_agent/src"
+  },
+  "include": ["task2_inbox_agent/src/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}

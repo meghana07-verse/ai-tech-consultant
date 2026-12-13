@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "subject": "Password help",
+    "body": "How can I reset my password?"
+  },
+  {
+    "id": 2,
+    "subject": "Domain",
+    "body": "How do I connect my domain?"
+  },
+  {
+    "id": 3,
+    "subject": "Staff access",
+    "body": "How do I add a staff member?"
+  },
+  {
+    "id": 4,
+    "subject": "Homepage",
+    "body": "How do I edit my homepage?"
+  },
+  {
+    "id": 5,
+    "subject": "Payment method",
+    "body": "How can I update my card?"
+  },
+  {
+    "id": 6,
+    "subject": "Refund",
+    "body": "Please refund my last payment."
+  },
+  {
+    "id": 7,
+    "subject": "Cancel plan",
+    "body": "I want to cancel my subscription."
+  },
+  {
+    "id": 8,
+    "subject": "Duplicate charge",
+    "body": "I was charged twice this month."
+  },
+  {
+    "id": 9,
+    "subject": "Complaint",
+    "body": "I am unhappy with the service."
+  },
+  {
+    "id": 10,
+    "subject": "No response",
+    "body": "Support has not replied to me."
+  },
+  {
+    "id": 11,
+    "subject": "Quote",
+    "body": "Can I get a quote for a redesign?"
+  },
+  {
+    "id": 12,
+    "subject": "Pricing",
+    "body": "What is the cost of custom development?"
+  },
+  {
+    "id": 13,
+    "subject": "Meeting",
+    "body": "Can we schedule a call?"
+  },
+  {
+    "id": 14,
+    "subject": "Reschedule",
+    "body": "I need to move our meeting."
+  },
+  {
+    "id": 15,
+    "subject": "Website error",
+    "body": "My website is showing an error."
+  },
+  {
+    "id": 16,
+    "subject": "Upload issue",
+    "body": "Images are not uploading."
+  },
+  {
+    "id": 17,
+    "subject": "DNS issue",
+    "body": "My domain is not resolving."
+  },
+  {
+    "id": 18,
+    "subject": "Invoice",
+    "body": "Please send me an invoice copy."
+  },
+  {
+    "id": 19,
+    "subject": "Follow up",
+    "body": "Can you follow up on ticket 123?"
+  },
+  {
+    "id": 20,
+    "subject": "Feature request",
+    "body": "I want to add a booking feature."
+  },
+  {
+    "id": 21,
+    "subject": "Delete account",
+    "body": "Please delete my account."
+  },
+  {
+    "id": 22,
+    "subject": "Login issue",
+    "body": "I cannot log in."
+  },
+  {
+    "id": 23,
+    "subject": "Mobile layout",
+    "body": "My website looks broken on mobile."
+  },
+  {
+    "id": 24,
+    "subject": "SEO",
+    "body": "How do I edit SEO settings?"
+  },
+  {
+    "id": 25,
+    "subject": "Email setup",
+    "body": "How do I configure business email?"
+  },
+  {
+    "id": 26,
+    "subject": "SSL",
+    "body": "My site says not secure."
+  },
+  {
+    "id": 27,
+    "subject": "New page",
+    "body": "I need a new landing page."
+  },
+  {
+    "id": 28,
+    "subject": "Search",
+    "body": "Can we improve site search?"
+  },
+  {
+    "id": 29,
+    "subject": "Slow site",
+    "body": "My website is very slow."
+  },
+  {
+    "id": 30,
+    "subject": "Training",
+    "body": "Can someone train my team?"
+  },
+  {
+    "id": 31,
+    "subject": "Data export",
+    "body": "How can I export my contacts?"
+  },
+  {
+    "id": 32,
+    "subject": "Backup",
+    "body": "Can I download a backup?"
+  },
+  {
+    "id": 33,
+    "subject": "Form",
+    "body": "How do I edit a contact form?"
+  },
+  {
+    "id": 34,
+    "subject": "Blog",
+    "body": "How do I publish a blog post?"
+  },
+  {
+    "id": 35,
+    "subject": "Membership",
+    "body": "How do I change membership levels?"
+  },
+  {
+    "id": 36,
+    "subject": "Notifications",
+    "body": "How do I change email notifications?"
+  },
+  {
+    "id": 37,
+    "subject": "Analytics",
+    "body": "Where can I see traffic reports?"
+  },
+  {
+    "id": 38,
+    "subject": "Broken link",
+    "body": "A link on my page is broken."
+  },
+  {
+    "id": 39,
+    "subject": "Domain renewal",
+    "body": "When does my domain renew?"
+  },
+  {
+    "id": 40,
+    "subject": "Upgrade",
+    "body": "How can I upgrade my plan?"
+  },
+  {
+    "id": 41,
+    "subject": "Downtime",
+    "body": "Is the site down?"
+  },
+  {
+    "id": 42,
+    "subject": "Security",
+    "body": "I am concerned about account security."
+  },
+  {
+    "id": 43,
+    "subject": "Content update",
+    "body": "Please update our business address."
+  },
+  {
+    "id": 44,
+    "subject": "Calendar",
+    "body": "How do I connect a calendar?"
+  },
+  {
+    "id": 45,
+    "subject": "Payment failed",
+    "body": "My payment failed."
+  },
+  {
+    "id": 46,
+    "subject": "Trial",
+    "body": "Can I extend my trial?"
+  },
+  {
+    "id": 47,
+    "subject": "Permissions",
+    "body": "How do I change user permissions?"
+  },
+  {
+    "id": 48,
+    "subject": "Import",
+    "body": "Can I import customer records?"
+  },
+  {
+    "id": 49,
+    "subject": "Language",
+    "body": "Can my site use two languages?"
+  },
+  {
+    "id": 50,
+    "subject": "Thank you",
+    "body": "Thanks for your help."
+  }
+]

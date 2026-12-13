@@ -1,0 +1,14 @@
+[
+  {
+    "question": "Cancel my subscription.",
+    "status": "open"
+  },
+  {
+    "question": "I was charged twice.",
+    "status": "open"
+  },
+  {
+    "question": "I cannot log in.",
+    "status": "open"
+  }
+]
