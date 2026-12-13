@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Tech Consultant | Project Showcase</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #0b1020;
+  color: #f5f7ff;
+  min-height: 100vh;
+  padding: 45px 20px;
+}
+
+.container { max-width: 1100px; margin: auto; }
+
+header { text-align: center; margin-bottom: 48px; }
+
+.tag {
+  display: inline-block;
+  padding: 8px 16px;
+  border: 1px solid #34436b;
+  border-radius: 30px;
+  color: #a9c5ff;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: clamp(34px, 6vw, 54px);
+  letter-spacing: -1.5px;
+  margin-bottom: 14px;
+}
+
+h1 span {
+  background: linear-gradient(90deg, #7c9cff, #c59cff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.subtitle {
+  color: #a5aec5;
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 650px;
+  margin: auto;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #8de6b0;
+  font-size: 12px;
+  margin-top: 20px;
+}
+
+.dot {
+  width: 8px; height: 8px;
+  background: #54dc91;
+  border-radius: 50%;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: linear-gradient(145deg, #19233b, #121a2d);
+  border: 1px solid #293755;
+  border-radius: 20px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  min-height: 330px;
+  transition: .25s ease;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  border-color: #819bff;
+  box-shadow: 0 15px 40px #0005;
+}
+
+.icon {
+  width: 55px; height: 55px;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+  font-size: 27px;
+  margin-bottom: 25px;
+}
+
+.blue { background: #263b69; }
+.green { background: #204b40; }
+.purple { background: #443263; }
+
+.number {
+  color: #9eafff;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+h2 { font-size: 22px; margin-bottom: 13px; }
+
+.description {
+  color: #aab4ca;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 24px;
+  flex-grow: 1;
+}
+
+.pill {
+  display: inline-block;
+  color: #8de6b0;
+  background: #173c32;
+  border-radius: 20px;
+  padding: 6px 11px;
+  font-size: 11px;
+  margin-bottom: 18px;
+  width: fit-content;
+}
+
+.btn {
+  display: block;
+  text-decoration: none;
+  text-align: center;
+  color: white;
+  background: linear-gradient(90deg, #526fe4, #8061d9);
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+footer {
+  text-align: center;
+  color: #78839e;
+  font-size: 13px;
+  margin-top: 48px;
+  line-height: 1.8;
+}
+
+@media(max-width: 850px) {
+  .cards { grid-template-columns: 1fr; }
+  .card { min-height: 280px; }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+  <div class="tag">BUSINESS LABS CAPSTONE PROJECT</div>
+  <h1>AI Tech <span>Consultant</span></h1>
+  <p class="subtitle">
+    An intelligent support automation platform connecting
+    knowledge retrieval, customer email assistance and
+    meeting-to-scope generation.
+  </p>
+  <div class="status"><span class="dot"></span> Three deployed API services</div>
+</header>
+
+<main class="cards">
+
+  <section class="card">
+    <div class="icon blue">🧠</div>
+    <div class="number">01 / KNOWLEDGE</div>
+    <h2>Knowledge Brain</h2>
+    <p class="description">
+      A knowledge retrieval API that crawls support articles
+      and provides relevant answers with source references.
+    </p>
+    <span class="pill">● API Deployed</span>
+    <a class="btn" href="https://knowledge-brain-api-8kpi.onrender.com/docs" target="_blank" rel="noopener">Explore API ↗</a>
+  </section>
+
+  <section class="card">
+    <div class="icon green">✉️</div>
+    <div class="number">02 / CUSTOMER SUPPORT</div>
+    <h2>Inbox Agent</h2>
+    <p class="description">
+      An email assistance API that uses the Knowledge Brain
+      to prepare customer reply drafts for human review.
+    </p>
+    <span class="pill">● API Deployed</span>
+    <a class="btn" href="https://inbox-agent-api-cx7y.onrender.com/health" target="_blank" rel="noopener">Explore API ↗</a>
+  </section>
+
+  <section class="card">
+    <div class="icon purple">📋</div>
+    <div class="number">03 / PROJECT SCOPING</div>
+    <h2>Meeting to Scope</h2>
+    <p class="description">
+      A meeting analysis API that extracts requirements,
+      estimates effort and compares scope changes.
+    </p>
+    <span class="pill">● API Deployed</span>
+    <a class="btn" href="https://meeting-to-scope-api-rzhi.onrender.com/docs" target="_blank" rel="noopener">Explore API ↗</a>
+  </section>
+
+</main>
+
+<footer>
+  <p>AI Tech Consultant · Business Labs Capstone</p>
+  <p>Three services · One project · Built with Python and TypeScript</p>
+</footer>
+
+</div>
+</body>
+</html>
