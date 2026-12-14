@@ -1,15 +1,14 @@
-
 # AI Tech Consultant
 
-A three-task capstone project containing a Knowledge Brain API, an Inbox Agent, and a Meeting-to-Scope service.
+A three-service capstone project containing a Knowledge Brain API, an Inbox Agent, and a Meeting-to-Scope service.
 
 ## Project Structure
 
-- `task1_knowledge_brain/` – Crawls Brilliant Directories help-centre articles, stores article content, and provides a knowledge retrieval API.
+- `task1_knowledge_brain/` – Crawls Brilliant Directories help-centre articles and provides knowledge retrieval.
 - `task2_inbox_agent/` – Uses the Knowledge Brain API to prepare customer email drafts and record human feedback.
 - `task3_meeting_to_scope/` – Extracts requirements from meeting transcripts, estimates effort, and compares scope changes.
-- `shared-docs/` – Shared project documentation.
-- `tests/` – Root-level tests.
+- `tests/` – Project test files.
+- `README.md`, `DESIGN.md`, `EVALS.md`, `AI_LOG.md` – Project documentation.
 
 ## Requirements
 
@@ -41,7 +40,7 @@ From the project root, run:
 python run_all.py
 ```
 
-The launcher starts all three services:
+The launcher starts all three local services.
 
 | Service | Local URL |
 |---|---|
@@ -53,27 +52,46 @@ Press `Ctrl + C` to stop the services.
 
 ## Initial Knowledge Ingestion
 
-Start the services, then send a POST request to:
+After starting the services, send a POST request to:
 
-`http://127.0.0.1:8000/crawl?limit=5`
+```text
+http://127.0.0.1:8000/crawl?limit=5
+```
 
 This fetches up to five help-centre articles from the Brilliant Directories support sitemap.
 
 ## Main API Endpoints
 
-**Task 1**
+### Task 1 – Knowledge Brain
+
 - `POST /crawl` – Ingest help-centre articles.
 - `POST /ask` – Retrieve relevant knowledge articles.
 
-**Task 2**
+### Task 2 – Inbox Agent
+
 - `GET /health` – Check service health.
 - `POST /draft` – Generate a customer email draft.
 - `POST /feedback` – Record human feedback.
 
-**Task 3**
+### Task 3 – Meeting to Scope
+
 - `GET /` – Check service status.
 - `POST /create-scope` – Extract requirements and estimate effort.
 - `POST /compare-scope` – Compare old and updated scope items.
+
+## Deployed Services
+
+- **Task 1 – Knowledge Brain:** https://knowledge-brain-api-8kpi.onrender.com/docs
+- **Task 2 – Inbox Agent:** https://inbox-agent-api-cx7y.onrender.com/health
+- **Task 3 – Meeting to Scope:** https://meeting-to-scope-api-rzhi.onrender.com/docs
+
+The services are demonstration deployments hosted on Render. Free-tier services may take time to start after periods of inactivity.
+
+## Deployment Verification
+
+- Task 1: Public API deployed and tested.
+- Task 2: Public API deployed; successfully calls Task 1.
+- Task 3: Public API deployed; both endpoints tested successfully.
 
 ## Current Limitations
 
@@ -86,22 +104,12 @@ This is an initial working baseline, not a production-ready system.
 - Automatic email sending is disabled; human approval is required.
 - Meeting requirements and estimates use basic keyword-based logic.
 - Task 3 does not yet integrate with the Knowledge Brain API.
-- Claude API integration is not implemented in this version.
+- Claude API integration is not implemented.
 
 Further development and evaluation are required before all assignment requirements can be considered complete.
-## Deployed Services
 
-### Task 1 – Knowledge Brain
-https://knowledge-brain-api-8kpi.onrender.com/docs
+## Repository
 
-### Task 2 – Inbox Agent
-https://inbox-agent-api-cx7y.onrender.com/health
+GitHub: https://github.com/meghana07-verse/ai-tech-consultant
 
-### Task 3 – Meeting to Scope
-https://meeting-to-scope-api-rzhi.onrender.com/docs
-
-## Deployment Verification
-
-- Task 1: Public API deployed and tested.
-- Task 2: Public API deployed; successfully calls Task 1.
-- Task 3: Public API deployed; both endpoints tested successfully.
+Project dashboard: https://meghana07-verse.github.io/ai-tech-consultant/
